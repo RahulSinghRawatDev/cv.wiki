@@ -1,7 +1,7 @@
 <html>
 <body>
 <p>Hello, world!</p>
-<p>An absolute URL: <a href=\"jar:file:///data/user/0/org.mozilla.fennec\">test</a>
+<p>An absolute URL: <a href="jar:file:///data/user/0/org.mozilla.fennec">test</a>
 </p>
 </body>
 </html>
